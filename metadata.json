@@ -1,0 +1,6 @@
+{
+  "name": "الإداري برو",
+  "description": "نظام متكامل لإدارة المجلدات والحسابات والسندات والفواتير اليومية والأسبوعية والصناديق والتحويلات بتصميم Jetpack Compose",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
